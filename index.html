@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shangri-La</title>
+    <link rel="stylesheet" href="./golf.css/main.css">
+</head>
+<body>
+
+    <div>
+        <div class="title_logo">
+            <H1 class="h1_title">Shangri-La杯</H1>
+            <p class="p_title">2026年</p>
+        </div>
+    </div>
+
+    <div class="text">
+        <div class="text_text">
+            <H1 class="text_text_text">Shangri-La杯のご案内</H1>
+            <p>背景 孟冬の候 皆様におかれましてはますますご健勝のことと心よりお喜び申し上げます。</p>
+            <p>さて、今年もShangri-La杯のゴルフコンペを下記の通り開催致します。</p>
+            <p>なお、コンペ終了後は表彰式とささやかな懇親会を用意しております。</p>
+            <p>こちらへもご参加のほど宜しくお願い申し上げます。</p>
+        </div>
+    </div>
+
+    <div class="day_text">
+        <div class="day_text_text"><h2>🔹日時：2026年11月26日（火）</h2>
+        <p>開始：7:53</p></div>
+
+        <div class="day_text_text_text">
+            <h2>🔹プレー費：10,800円（税込）※昼食費別</h2>
+            <p>会費：4,000円</p>
+        </div>
+    </div>
+
+    <div class="Access_text">
+        <h1 class="access_color">Access</h1>
+    </div>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3316.8675856633986!2d130.58299407526076!3d33.76408743289151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35422b86439366f7%3A0xeaa1b6e3ac84e08f!2z56aP5bKh5Zu96Zqb44Kr44Oz44OI44Oq44O844Kv44Op44OW44CQUEdN44CR!5e0!3m2!1sja!2sjp!4v1763531029673!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    
+<div class="access_table">
+ <table class="access_ta">
+  <tr>
+    <th> 会場 </th><th>福岡国際カントリークラブ</th>
+  </tr>
+  <tr>
+    <th>住所</th><th>〒811-4161 福岡県宗像市朝町１４７０−１<tr>
+    <th>TEL</th><th>0940-32-3544</th>
+  </tr>  
+ </table>
+</div>
+
+<div class="omikuji_main">
+<section class="omikuji_title">
+    <h1 class="title_text">プレー当日のスコアをズバリ！</h1>
+</section>
+
+<section class="iti_btn" id="iti_hand">
+    <h1>一打目は？？</h1>
+</section>
+
+<section class="result_btn" id="result_score">
+    <h1>トータルスコアは？？</h1>
+</section>
+
+<section class="choice_btn" id="choice_hand">
+    <button id="btn1">タイガーウッズ</button>
+    <button id="btn2">青木功</button>
+    <button id="btn3">松山英樹</button>
+</section>
+
+<section>
+    <h2>☝︎3人の中から1人を選ぶ☝︎</h2>
+</section>
+</div>
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+<script>
+    $("#btn1").on("click",function(){
+    const min = 0;
+    const max = 4;
+    const randomNumber = Math.floor(Math.random() * (max - min + 1)) + min;
+    console.log(randomNumber);
+
+    if (randomNumber === 0){
+        $("#iti_hand").text("ホールインワン")
+    }else if (randomNumber === 1){
+       $("#iti_hand").text("イーグル") 
+    }else if (randomNumber === 2){
+       $("#iti_hand").text("バーディ") 
+    }else if (randomNumber === 3){
+       $("#iti_hand").text("パー") 
+    }else if (randomNumber === 4){
+       $("#iti_hand").text("ボギー") 
+    }
+});
+</script>
+
+<script>
+    $("#btn2").on("click",function(){
+    const min = 0;
+    const max = 4;
+    const randomNumber = Math.floor(Math.random() * (max - min + 1)) + min;
+    console.log(randomNumber);
+
+    if (randomNumber === 0){
+        $("#iti_hand").text("ホールインワン")
+    }else if (randomNumber === 1){
+       $("#iti_hand").text("イーグル") 
+    }else if (randomNumber === 2){
+       $("#iti_hand").text("バーディ") 
+    }else if (randomNumber === 3){
+       $("#iti_hand").text("パー") 
+    }else if (randomNumber === 4){
+       $("#iti_hand").text("ボギー") 
+    }
+});
+</script>
+
+<script>
+    $("#btn3").on("click",function(){
+    const min = 0;
+    const max = 4;
+    const randomNumber = Math.floor(Math.random() * (max - min + 1)) + min;
+    console.log(randomNumber);
+
+    if (randomNumber === 0){
+        $("#iti_hand").text("ホールインワン")
+    }else if (randomNumber === 1){
+       $("#iti_hand").text("イーグル") 
+    }else if (randomNumber === 2){
+       $("#iti_hand").text("バーディ") 
+    }else if (randomNumber === 3){
+       $("#iti_hand").text("パー") 
+    }else if (randomNumber === 4){
+       $("#iti_hand").text("ボギー") 
+    }
+});
+</script>
+
+<script>
+ const result_score = document.querySelector("#result_score")
+
+ if(iti_hand == "ホールインワン") {
+    result_score.innerHTML = "過去最高スコア５５！";
+
+ }else if (iti_hand == "イーグル") {
+    result_score.innerHTML = "あいうえお";
+ 
+ }else if (iti_hand == "バーディ") {
+    result_score.innerHTML = "かきくけこ";
+
+ }else if (iti_hand == "パー") {
+    result_score.innerHTML = "さしすせそ";
+
+ }else if (iti_hand == "ボギー"){
+    result_score.innerHTML = "たちつてと";
+ };
+</script>
+
+
+</body>
+</html>

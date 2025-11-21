@@ -1,0 +1,76 @@
+body {width: 1200px;}
+
+.title_logo{
+    background: url(../ゴルフ写真.jpg);
+    background-size: cover;
+    background-position: bottom;
+    height: 300px;
+    font-size: 35px;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.h1_title{text-align: center;}
+
+.p_title{
+    font-size: 50px;
+    text-align: center;
+}
+
+.text_text{display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+
+.text_text_text{color: #006600;}
+
+.day_text{display: flex;
+justify-content: space-around;
+align-items: center;
+}
+
+p{font-size: 20px;}
+
+.Access_text{display: flex;
+justify-content: center;
+align-items: center;
+height: 200px;
+background-color: #fafafa;
+}
+
+.access_color{color: black;}
+
+iframe{width: 1200px;
+height: 300px;}
+
+.access_table{height: 200px;
+background-color: #fafafa;}
+
+.access_ta{
+display: flex;
+justify-content: center;
+ padding-bottom: 60px;
+text-align: left;
+}
+
+.access_ta th{
+ padding: 15px 30px;}
+
+ button{
+    width: 200px;
+    height: 10vh;
+ }
+
+ .omikuji_main{display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;}
+
+.omikuji_title{background-color: black;
+width: 800px;}
+
+.title_text{color: white;
+text-align: center;}
